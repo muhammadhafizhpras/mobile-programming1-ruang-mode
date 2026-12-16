@@ -46,3 +46,57 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# ============================================================
+# Credentials & secrets — JANGAN pernah di-commit
+# ============================================================
+# Environment / dart-define files
+.env
+.env.*
+!.env.example
+*.env
+dart_defines.json
+dart-defines.json
+config/secrets*.json
+lib/**/secrets.dart
+lib/**/env.dart
+
+# Android signing (keystore & password)
+key.properties
+**/android/key.properties
+*.jks
+*.keystore
+**/android/local.properties
+**/android/app/upload-keystore*
+
+# iOS / Apple signing
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+**/ios/Flutter/ephemeral/
+AuthKey_*.p8
+
+# Firebase / Google services
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+.firebaserc
+firebase-debug.log
+
+# Kunci privat, sertifikat & service account
+*.pem
+*.key
+*.p8
+*.der
+*.crt
+*credentials*.json
+*service-account*.json
+*service_account*.json
+client_secret*.json
+secrets/
+credentials/
+
+# Lock file LibreOffice/Word (bukan credential, tapi ikut ter-commit)
+.~lock.*#
+~$*
